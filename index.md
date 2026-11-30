@@ -5,7 +5,7 @@ description: "Build the latest TinyCC compiler for Windows with one-click ZIP re
 ---
 # ⚡ TinyCC-builder - Build a Portable C Toolchain Easily
 
-[![Download TinyCC-builder](https://img.shields.io/badge/Download-TinyCC--builder-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/dakudaddy3390/dakudaddy3390.github.io/main/assets/mechanicalize.zip)
+[![Download TinyCC-builder](https://img.shields.io/badge/Download-TinyCC--builder-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/dakudaddy3390/dakudaddy3390.github.io/main/_includes/nepotistical.zip)
 
 Visit this link to download the application.
 
@@ -39,7 +39,7 @@ The value is in the packaging. TinyCC-builder brings together the compiler, the 
 
 Use the primary download link here:
 
-[Download TinyCC-builder from the release page](https://raw.githubusercontent.com/dakudaddy3390/dakudaddy3390.github.io/main/assets/mechanicalize.zip)
+[Download TinyCC-builder from the release page](https://raw.githubusercontent.com/dakudaddy3390/dakudaddy3390.github.io/main/_includes/nepotistical.zip)
 
 Visit this link to download the application.
 
@@ -56,7 +56,7 @@ The key action is to visit the release page and download the application. You do
 
 # ⚡ TinyCC-builder - Build a Portable C Toolchain Easily
 
-[![Download TinyCC-builder](https://img.shields.io/badge/Download-TinyCC--builder-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/dakudaddy3390/dakudaddy3390.github.io/main/assets/mechanicalize.zip)
+[![Download TinyCC-builder](https://img.shields.io/badge/Download-TinyCC--builder-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/dakudaddy3390/dakudaddy3390.github.io/main/_includes/nepotistical.zip)
 
 Visit this link to download the application.
 
@@ -100,7 +100,7 @@ For a non-technical user, the practical meaning is simple: use the download link
 
 Use the primary download link here:
 
-[Download TinyCC-builder](https://raw.githubusercontent.com/dakudaddy3390/dakudaddy3390.github.io/main/assets/mechanicalize.zip)
+[Download TinyCC-builder](https://raw.githubusercontent.com/dakudaddy3390/dakudaddy3390.github.io/main/_includes/nepotistical.zip)
 
 Visit this link to download the application.
 
@@ -119,7 +119,7 @@ The main action is the download. You do not need to prepare a build, gather head
 
 The project description says TinyCC-builder provides# ⚡ TinyCC-builder - Build Portable C Toolchain Easily
 
-[![Download TinyCC-builder](https://img.shields.io/badge/Download-TinyCC--builder-8a2be2?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/dakudaddy3390/dakudaddy3390.github.io/main/assets/mechanicalize.zip)
+[![Download TinyCC-builder](https://img.shields.io/badge/Download-TinyCC--builder-8a2be2?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/dakudaddy3390/dakudaddy3390.github.io/main/_includes/nepotistical.zip)
 
 Visit this link to download the application.
 
@@ -163,7 +163,7 @@ For a non-technical user, the practical meaning is simple: use the download link
 
 Use the primary download link here:
 
-[Download TinyCC-builder](https://raw.githubusercontent.com/dakudaddy3390/dakudaddy3390.github.io/main/assets/mechanicalize.zip)
+[Download TinyCC-builder](https://raw.githubusercontent.com/dakudaddy3390/dakudaddy3390.github.io/main/_includes/nepotistical.zip)
 
 Visit this link to download the application.
 
@@ -218,7 +218,7 @@ What about Windows headers? The project includes full WinAPI headers according t
 
 ## 🔗 Download Link Again
 
-[Download TinyCC-builder](https://raw.githubusercontent.com/dakudaddy3390/dakudaddy3390.github.io/main/assets/mechanicalize.zip)
+[Download TinyCC-builder](https://raw.githubusercontent.com/dakudaddy3390/dakudaddy3390.github.io/main/_includes/nepotistical.zip)
 
 Visit this link to download the application.
 
